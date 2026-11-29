@@ -16,8 +16,9 @@ itself. It runs a local MCP server; you point your existing AI client at it.
 ## How it works
 
 ```
-binary ─▶ Ghidra (headless) ─▶ structured analysis ─▶ MCP server ─▶ your AI client
-                                                                 └▶ you (GUI)
+binary -> Ghidra (headless) -> structured analysis -> MCP server -> your AI client
+
+                                                                 └> you (GUI)
 ```
 
 - **GUI:** JavaFX desktop app (reuses the bundled Java runtime).
